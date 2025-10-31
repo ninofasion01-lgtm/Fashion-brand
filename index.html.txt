@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nino Fashion | Redefining Elegance at Its Peak</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff;
+      color: #000;
+    }
+
+    header {
+      background-color: #000;
+      color: gold;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header img {
+      width: 120px;
+      display: block;
+      margin: 0 auto 10px;
+      border-radius: 10px;
+    }
+
+    nav {
+      background-color: #111;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: gold;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    section {
+      padding: 30px 15px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #bfa12a;
+      text-align: center;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 5px;
+      border: 2px solid #000;
+    }
+
+    .whatsapp {
+      display: block;
+      background-color: gold;
+      color: #000;
+      text-align: center;
+      font-weight: 700;
+      padding: 15px;
+      margin: 30px auto;
+      width: 200px;
+      border-radius: 30px;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #000;
+      color: #fff;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer span {
+      color: gold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="images/logo.jpg" alt="Nino Fashion Logo" />
+    <h1>Nino Fashion</h1>
+    <p>Redefining Elegance at Its Peak</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#native">Native Wears</a>
+    <a href="#sports">Sportswear</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Welcome to <strong>Nino Fashion</strong> — where we redefine elegance at its peak.
+      We specialize in both male and female bespoke outfits, ensuring every stitch
+      speaks of class and perfection. Our collections blend traditional craftsmanship
+      with a modern luxurious touch.
+    </p>
+    <h3>Our Vision</h3>
+    <p>To become a leading fashion brand known for creativity, elegance, and unmatched quality.</p>
+    <h3>Our Promise</h3>
+    <p>We promise to deliver excellence through every fabric and design — styled to fit your personality.</p>
+  </section>
+
+  <section id="native">
+    <h2>Native Wears Collection</h2>
+    <div class="gallery">
+      <img src="images/native1.jpg" alt="Native Wear 1" />
+      <img src="images/native2.jpg" alt="Native Wear 2" />
+      <img src="images/native3.jpg" alt="Native Wear 3" />
+      <img src="images/native4.jpg" alt="Native Wear 4" />
+      <img src="images/native5.jpg" alt="Native Wear 5" />
+    </div>
+  </section>
+
+  <section id="sports">
+    <h2>Sportswear Collection</h2>
+    <div class="gallery">
+      <img src="images/sports1.jpg" alt="Sportswear 1" />
+      <img src="images/sports2.jpg" alt="Sportswear 2" />
+      <img src="images/sports3.jpg" alt="Sportswear 3" />
+      <img src="images/sports4.jpg" alt="Sportswear 4" />
+      <img src="images/sports5.jpg" alt="Sportswear 5" />
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p style="text-align:center;">Reach us directly on WhatsApp for custom orders and inquiries.</p>
+    <a class="whatsapp" href="https://wa.me/2347040706796" target="_blank">Chat on WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2025 <span>Nino Fashion</span>. All rights reserved.</p>
+    <p>Thank you for visiting Nino Fashion.</p>
+  </footer>
+</body>
+</html>
